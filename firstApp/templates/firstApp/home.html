@@ -8,4 +8,8 @@
     optio eaque fugit aperiam obcaecati praesentium maxime 
     reiciendis enim incidunt dignissimos repellendus sit temporibus?</p>
 </div>
+{% for person in persons %}
+{{person.name}}
+{{person.description}}<br>
+{% endfor %}
 {% endblock %}

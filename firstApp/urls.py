@@ -2,5 +2,6 @@ from django.urls import path
 
 from.import views
 urlpatterns=[
-    path('home/', views.homePage)
+    path('home/', views.home ,name='home'),
+    path('form/', views.form1)
 ]

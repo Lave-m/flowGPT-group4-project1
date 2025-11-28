@@ -1,0 +1,13 @@
+{%extends 'main.html'%}
+
+{% block content %}
+
+<form action="" method="HOST">
+
+    {% csrf_token %}
+    {{form}}
+    <button>Save</button>
+</form>
+
+
+{% endblock %}
