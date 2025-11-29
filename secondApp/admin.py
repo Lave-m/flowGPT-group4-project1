@@ -1,5 +1,5 @@
 from django.contrib import admin
-from . import models
+from .models import Gallery
 # Register your models here.
 
-admin.site.register(models.gallery)
+admin.site.register(Gallery)

@@ -1,8 +1,13 @@
 from django.db import models
 
 # Create your models here.
-class gallery(models.Model):
-    name1=models.CharField(max_length=100)
-    description1=models.CharField(max_length=250)
-    price1=models.FloatField()
-    
+class Gallery(models.Model):
+    name = models.CharField(max_length=100)
+    artist = models.CharField(max_length=100)
+    description = models.CharField(max_length=250)
+    image = models.CharField(max_length=200)
+    price = models.FloatField()
+    created_at = models.DateField(auto_now_add=True)
+
+    def __str__(self):
+        return self.name
